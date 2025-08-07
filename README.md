@@ -78,7 +78,7 @@ App runs at: `http://localhost:3000`
 
 **Shubhadip Gorai**  
 B.Tech IT Graduate, Techno Main Salt Lake (2025)  
-GitHub: shubhadip2002git  
+GitHub: https://github.com/shubhadip2002git
 Email: shubhadipgorai62@gmail.com
 
 ---
