@@ -1,3 +1,4 @@
+
 # 🌦️ MWV Weather Dashboard
 
 This is a fully responsive weather dashboard built using **ReactJS** and **TailwindCSS**, where users can:
@@ -10,7 +11,7 @@ This is a fully responsive weather dashboard built using **ReactJS** and **Tailw
 
 ## 🚀 Live Demo
 
-👉 [Your Vercel Link Here](https://your-project.vercel.app) *(Replace after deployment)*
+👉 https://shubhadip-weather-dashboard.vercel.app
 
 ---
 
@@ -41,7 +42,7 @@ This is a fully responsive weather dashboard built using **ReactJS** and **Tailw
 
 1. Clone this repo:
 ```bash
-git clone https://github.com/your-username/weather-dashboard.git
+git clone https://github.com/shubhadip2002git/weather-dashboard.git
 cd weather-dashboard
 ```
 
@@ -61,8 +62,7 @@ App runs at: `http://localhost:3000`
 
 ## 🔌 API Used
 
-- [Open-Meteo Archive API](https://open-meteo.com/en/docs/historical-weather-api)
-- Only supports past data (not future dates)
+- https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=2025-07-18&end_date=2025-08-01&hourly=temperature_2m 
 
 ---
 
@@ -78,8 +78,8 @@ App runs at: `http://localhost:3000`
 
 **Shubhadip Gorai**  
 B.Tech IT Graduate, Techno Main Salt Lake (2025)  
-GitHub: [your-username]  
-Email: [your-email@example.com]
+GitHub: shubhadip2002git  
+Email: shubhadipgorai62@gmail.com
 
 ---
 
