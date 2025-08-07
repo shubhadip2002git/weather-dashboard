@@ -1,70 +1,86 @@
-# Getting Started with Create React App
+# 🌦️ MWV Weather Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a fully responsive weather dashboard built using **ReactJS** and **TailwindCSS**, where users can:
+- Draw custom polygons on a map
+- Select a time range using a dual-handle slider
+- Fetch historical temperature data from **Open-Meteo Archive API**
+- Apply custom rules to color each polygon based on temperature conditions
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Live Demo
 
-### `npm start`
+👉 [Your Vercel Link Here](https://your-project.vercel.app) *(Replace after deployment)*
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📸 Features
 
-### `npm test`
+- 🗺️ Draw polygons (min 3 – max 12 points) on an interactive map
+- 🕒 Timeline slider to pick time range (last 15 days, hourly data)
+- 🌡️ Weather fetch using polygon centroid + Open-Meteo API
+- 🎨 Rules engine to color polygons based on temperature (>, <, =)
+- ⚙️ Zustand for state management
+- 📱 Fully responsive UI with TailwindCSS
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- ReactJS (JavaScript)
+- TailwindCSS
+- Zustand (state management)
+- React-Leaflet (maps)
+- UUID (unique polygon IDs)
+- Date-fns (date calculations)
+- Open-Meteo Archive API
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ▶️ How to Run Locally
 
-### `npm run eject`
+1. Clone this repo:
+```bash
+git clone https://github.com/your-username/weather-dashboard.git
+cd weather-dashboard
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. Install dependencies:
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+3. Start the development server:
+```bash
+npm start
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+App runs at: `http://localhost:3000`
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🔌 API Used
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- [Open-Meteo Archive API](https://open-meteo.com/en/docs/historical-weather-api)
+- Only supports past data (not future dates)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🧠 Notes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- Slider caps automatically to prevent invalid API dates
+- If user selects invalid range (like future), the app adjusts safely
+- Coloring logic applies in real-time when rules or slider change
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 👨‍💻 Author
 
-### Making a Progressive Web App
+**Shubhadip Gorai**  
+B.Tech IT Graduate, Techno Main Salt Lake (2025)  
+GitHub: [your-username]  
+Email: [your-email@example.com]
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+_Generated on August 07, 2025_
