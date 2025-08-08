@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import TimelineSlider from "./components/TimelineSlider";
 import MapView from "./components/MapView";
 import Sidebar from "./components/Sidebar";
@@ -11,12 +11,15 @@ function App() {
 
   const handleTimeChange = (start, end) => {
     setTimeRange([start, end]);
-    console.log("Timeline Range:", start, end);
+    // console.log("Timeline Range:", start, end);
   };
 
   useWeatherFetcher(timeRange[0], timeRange[1]);
 
-  console.log("Polygons:", polygons); // ✅ Check if polygons are drawn
+  useEffect(() => {
+    console.log("Polygons:", polygons);
+  }, [polygons]);   // ✅ Check if polygons are drawn
+
   return (
     <div className="min-h-screen bg-gray-100 text-gray-800">
       <header className="p-4 text-center bg-white shadow">

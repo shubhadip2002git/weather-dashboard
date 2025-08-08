@@ -33,7 +33,7 @@ export default function useWeatherFetcher(startDateRaw, endDateRaw) {
         const [lat, lon] = getCentroid(p.coords);
         const url = `https://archive-api.open-meteo.com/v1/archive?latitude=${lat}&longitude=${lon}&start_date=${sDate}&end_date=${eDate}&hourly=temperature_2m`;
 
-        console.log(" Fetching:", url);
+        // console.log(" Fetching:", url);
 
         try {
           const res = await fetch(url);
@@ -55,5 +55,5 @@ export default function useWeatherFetcher(startDateRaw, endDateRaw) {
     if (polygons.length > 0 && startDateRaw && endDateRaw) {
       fetchWeather();
     }
-  }, [polygons, startDateRaw, endDateRaw]);
+  }, [polygons]);
 }

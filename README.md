@@ -9,24 +9,31 @@ This is a fully responsive weather dashboard built using **ReactJS** and **Tailw
 
 ---
 
-## 🚀 Live Demo
+## Live Demo
 
 👉 https://shubhadip-weather-dashboard.vercel.app
 
 ---
 
-## 📸 Features
+## Features
 
-- 🗺️ Draw polygons (min 3 – max 12 points) on an interactive map
-- 🕒 Timeline slider to pick time range (last 15 days, hourly data)
-- 🌡️ Weather fetch using polygon centroid + Open-Meteo API
-- 🎨 Rules engine to color polygons based on temperature (>, <, =)
-- ⚙️ Zustand for state management
-- 📱 Fully responsive UI with TailwindCSS
+- Draw polygons on the map
+- Fetch temperature data by time range
+- Color polygons by rules
 
 ---
 
-## 🛠️ Tech Stack
+## Polygon Drawing & Deletion
+
+- **Click** on the map to add polygon points (minimum 3, maximum 12)
+- **Double-click** on the last point to complete and **save** the polygon
+- Once completed, the polygon is automatically saved and added to the list
+- **Long-press (click and hold)** on a polygon to delete it
+
+
+---
+
+## Tech Stack
 
 - ReactJS (JavaScript)
 - TailwindCSS
@@ -38,7 +45,7 @@ This is a fully responsive weather dashboard built using **ReactJS** and **Tailw
 
 ---
 
-## ▶️ How to Run Locally
+## How to Run Locally
 
 1. Clone this repo:
 ```bash
@@ -66,7 +73,7 @@ App runs at: `http://localhost:3000`
 
 ---
 
-## 🧠 Notes
+## Notes
 
 - Slider caps automatically to prevent invalid API dates
 - If user selects invalid range (like future), the app adjusts safely
@@ -74,7 +81,7 @@ App runs at: `http://localhost:3000`
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Shubhadip Gorai**  
 B.Tech IT Graduate, Techno Main Salt Lake (2025)  
